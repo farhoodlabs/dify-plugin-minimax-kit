@@ -1,6 +1,6 @@
 import requests
 
-API_ENDPOINT = "https://api.minimaxi.com/v1"
+API_ENDPOINT = "https://api.minimax.io/v1"
 
 
 class MiniMaxBaseTool:
